@@ -49,10 +49,9 @@ As a science-oriented person, my long-term vision is to develop intelligent syst
 
 ## Research Interests
 
-- **Physics-informed machine learning (PIML)** and generative AI for scientific discovery and inverse problems
-- **Inverse design of origami structures** and their engineering applications
-- **Topology optimization of composite laminates** through physics-informed learning
-- **Molecular dynamics and AI-driven design of DNA origami** (oxDNA, cadnano, tacoxDNA)
+- **Applied machine learning:** physics-informed machine learning (PIML) and generative AI for scientific discovery and inverse problems
+- **Structures:** inverse design and nonlinear dynamics of origami structures, and topology optimization of composite laminates through physics-informed learning
+- **Bio-physics:** molecular dynamics simulation and AI-driven design of DNA origami (oxDNA, cadnano, tacoxDNA)
 
 ## Research Highlights
 
