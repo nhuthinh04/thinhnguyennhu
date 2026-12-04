@@ -23,7 +23,7 @@ announcements:
 ---
 
 <style>
-  figure.hl { margin: 0.8rem 0 1.4rem; }
+  figure.hl { width: 80%; margin: 0.8rem auto 1.4rem; }
   figure.hl img, figure.hl video { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--global-divider-color); border-radius: 4px; }
   figure.hl figcaption { margin-top: 0.4rem; font-size: 0.85rem; color: var(--global-text-color-light); }
   .hl-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin: -0.4rem 0 0.6rem; }

@@ -12,7 +12,9 @@ related_publications: true
 **Paper:** *Multiple Kresling Origami Designs for One Target Energy Curve: Inverse Design with a Multi-Branch Physics-Informed Neural Network.* {% cite nguyennhu2026multiple %}  
 **Affiliation:** AiRA Lab and Origami Technology Lab, HUST
 
+<div style="width:80%;margin:0 auto">
 {% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_pinn_journal.png" class="img-fluid rounded z-depth-1" alt="Kresling model, target energy curve and multiple designs" caption="(a) Kresling model, its spring representation, and monostable and bistable energy curves. (b) A target energy curve and the multiple designs found for n = 5 to 12." %}
+</div>
 
 ### Problem
 Different Kresling geometries can produce nearly the same energy curve, so the inverse design problem has more than one answer. A standard network returns a single design.

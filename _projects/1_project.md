@@ -11,7 +11,9 @@ related_publications: true
 **Status:** B.Sc. graduation thesis (VPMS Award) · Related published work: {% cite vuong2026gradient %}  
 **Affiliation:** Origami Technology Lab and AiRA Lab, HUST
 
+<div style="width:80%;margin:0 auto">
 {% include figure.liquid loading="eager" path="assets/img/research/thesis_kresling_pinn.png" class="img-fluid rounded z-depth-1" alt="Kresling geometry, PINN architecture and loss function" caption="Kresling geometry (left), network architecture (top right), and loss function (bottom right)." %}
+</div>
 
 ### Problem
 A Kresling cell couples axial compression with rotation of its top polygon, and its elastic energy can be monostable or bistable. Choosing the design parameters that reproduce a desired energy curve is an inverse problem.
@@ -22,5 +24,5 @@ A Kresling cell couples axial compression with rotation of its top polygon, and 
 - **Loss.** A target-energy loss compares the model energy with the target curve. A physics loss penalizes ∂U/∂φ, the equilibrium condition, and the total loss combines both terms with weights.
 
 ### Training animation
-<video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata" style="width:100%;height:auto;border-radius:4px"></video>
-<p style="font-size:0.85rem"><em>Evolution of the PINN during training.</em></p>
+<video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata" style="display:block;width:80%;height:auto;margin:0 auto;border-radius:4px"></video>
+<p style="font-size:0.85rem;width:80%;margin:0.3rem auto 0"><em>Evolution of the PINN during training.</em></p>

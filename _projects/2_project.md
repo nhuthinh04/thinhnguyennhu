@@ -11,7 +11,9 @@ related_publications: true
 **Status:** Published: {% cite nguyen2025dynamic %} · Submitted preprint: {% cite nguyen2026comprehensive %}  
 **Affiliation:** Origami Technology Lab, HUST
 
+<div style="width:80%;margin:0 auto">
 {% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_vibration.png" class="img-fluid rounded z-depth-1" alt="Kresling vibration model, method and results" caption="(a) Dynamic model with springs and dampers. (b) Solution method. (c) Bifurcation diagram versus forcing amplitude. (d) Phase portraits. (e) Basins of attraction." %}
+</div>
 
 ### Problem
 A multistable Kresling cell driven by a harmonic force can stay in one stable state, jump between states, or respond chaotically. Mapping these regimes is needed to use the cell as a dynamic metamaterial.
