@@ -1,6 +1,6 @@
 {
   "basics": {
-    "name": "Thinh Nguyen Nhu",
+    "name": "Thinh Nguyen-Nhu",
     "label": "Mechatronics Engineer & AI Researcher",
     "image": "assets/img/prof_pic.jpg",
     "email": "nhuthinh2004@gmail.com",
@@ -116,28 +116,28 @@
       "name": "Spatial Dynamic Modeling of Magnetically Actuated Kresling Origami: A Bar-and-Hinge Framework",
       "publisher": "International Conference on Modern Mechanics and Applications (ICOMMA 2027) (in preparation)",
       "releaseDate": "2026",
-      "summary": "Thinh Nguyen Nhu, Duy Pham Minh, Chien Truong-Quoc, Thao Thai Phuong"
+      "summary": "Thinh Nguyen-Nhu, Duy Pham Minh, Chien Truong-Quoc, Thao Thai Phuong"
     },
     {
       "name": "Gradient-Based Inverse Design of Kresling Origami via Neural Surrogate Modeling",
       "publisher": "Robotics and Mechatronics, ISRM 2026",
       "releaseDate": "2026-07-03",
       "url": "https://doi.org/10.1007/978-3-032-29469-2_39",
-      "summary": "Thanh Trung Vuong, Duc Thu Nguyen, Nguyen Nhu Thinh, Thao Thai Phuong, Chien Truong Quoc"
+      "summary": "Thanh Trung Vuong, Duc Thu Nguyen, Thinh Nguyen-Nhu, Thao Thai Phuong, Chien Truong Quoc"
     },
     {
       "name": "A Comprehensive Analysis of Global Dynamics and Bifurcation of a Kresling Origami Structure",
       "publisher": "SSRN (Submitted)",
       "releaseDate": "2026",
       "url": "https://doi.org/10.2139/ssrn.6721329",
-      "summary": "Minh-Tuan Nguyen-Thai, Thinh Nguyen Nhu, Ngoc-Vu Le-Nguyen, Chien Truong-Quoc, Thao Phuong Thai"
+      "summary": "Minh-Tuan Nguyen-Thai, Thinh Nguyen-Nhu, Ngoc-Vu Le-Nguyen, Chien Truong-Quoc, Thao Phuong Thai"
     },
     {
       "name": "Dynamic Behavior of Kresling Origami under Harmonic Excitation: A Five-Parameter Energy Framework",
       "publisher": "The 8th International Conference on Engineering Mechanics and Automation (ICEMA25)",
       "releaseDate": "2025-11-14",
       "url": "https://doi.org/10.15625/vap.2026.0031",
-      "summary": "Thinh Nguyen Nhu, Chien Truong Quoc, Thao Thai Phuong"
+      "summary": "Thinh Nguyen-Nhu, Chien Truong Quoc, Thao Thai Phuong"
     }
   ],
   "awards": [

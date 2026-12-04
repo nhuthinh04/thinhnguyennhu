@@ -1,5 +1,5 @@
 cv:
-  name: Thinh Nguyen Nhu
+  name: Thinh Nguyen-Nhu
   label: AI Researcher (Physics-Informed Machine Learning)
   email: nhuthinh2004@gmail.com
   location: Hanoi, Vietnam
@@ -96,7 +96,7 @@ cv:
 
       - title: "Spatial Dynamic Modeling of Magnetically Actuated Kresling Origami: A Bar-and-Hinge Framework"
         authors:
-          - Thinh Nguyen Nhu
+          - Thinh Nguyen-Nhu
           - Duy Pham Minh
           - Chien Truong-Quoc
           - Thao Thai Phuong
@@ -107,7 +107,7 @@ cv:
         authors:
           - Thanh Trung Vuong
           - Duc Thu Nguyen
-          - Nguyen Nhu Thinh
+          - Thinh Nguyen-Nhu
           - Thao Thai Phuong
           - Chien Truong Quoc
         publisher: Robotics and Mechatronics, ISRM 2026
@@ -117,7 +117,7 @@ cv:
       - title: A Comprehensive Analysis of Global Dynamics and Bifurcation of a Kresling Origami Structure
         authors:
           - Minh-Tuan Nguyen-Thai
-          - Thinh Nguyen Nhu
+          - Thinh Nguyen-Nhu
           - Ngoc-Vu Le-Nguyen
           - Chien Truong-Quoc
           - Thao Phuong Thai
@@ -127,7 +127,7 @@ cv:
 
       - title: "Dynamic Behavior of Kresling Origami under Harmonic Excitation: A Five-Parameter Energy Framework"
         authors:
-          - Thinh Nguyen Nhu
+          - Thinh Nguyen-Nhu
           - Chien Truong Quoc
           - Thao Thai Phuong
         publisher: The 8th International Conference on Engineering Mechanics and Automation (ICEMA25)

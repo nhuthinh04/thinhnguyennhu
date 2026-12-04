@@ -4,12 +4,12 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Thinh
-middle_name: Nguyen
-last_name: Nhu
+middle_name:
+last_name: Nguyen-Nhu
 contact_note: >
   Feel free to reach out via email or connect on LinkedIn / GitHub!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Thinh Nguyen Nhu — AI researcher at the Hanoi University of Science and Technology (HUST), working on physics-informed machine learning, origami metamaterials, and scientific computing.
+  Thinh Nguyen-Nhu — AI researcher at the Hanoi University of Science and Technology (HUST), working on physics-informed machine learning, origami metamaterials, and scientific computing.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
