@@ -32,7 +32,9 @@ announcements:
 
 I am an AI researcher working at the interface of **physics-informed machine learning** and **computational mechanics**. I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at [AiRA Lab](https://aira-hust.github.io/AiRA/), Hanoi University of Science and Technology (HUST). I build learning-based models that are constrained by the governing physics, so that they can be used to understand, design, and control mechanical metamaterials. Kresling origami is my main testbed.
 
-I am seeking **Ph.D. positions and scholarships** in physics-informed and scientific machine learning, and I welcome contact from prospective advisors. [CV (PDF)]({{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [Email](mailto:nhuthinh2004@gmail.com)
+As a science-oriented person, my long-term vision is to develop intelligent systems and structures that learn from the fundamental principles of physics, biology, and engineering. My ultimate goal is to build physics-grounded AI models that enable the understanding, design, and control of next-generation smart systems.
+
+[CV (PDF)]({{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [Email](mailto:nhuthinh2004@gmail.com)
 
 ## News
 
