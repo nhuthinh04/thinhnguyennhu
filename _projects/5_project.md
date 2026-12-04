@@ -1,19 +1,22 @@
 ---
 layout: page
-title: PINN for Composite Laminates Analysis & Optimization
-description: Physics-Informed Neural Networks (PINN) for structural analysis and design optimization of composite laminates based on First-order Shear Deformation Theory (FSDT) with ICMAM Lab Collaborative (HCMUT).
-img: assets/img/2.jpg
+title: PINN for Composite Laminates - Analysis and Topology Optimization
+description: Physics-informed neural networks for structural analysis and topology optimization of composite laminates under first-order shear deformation theory.
+img: assets/img/research/composite_laminate_topology_optimization.png
 importance: 5
-category: Research
+category: AI for Science and Engineering
 giscus_comments: false
 ---
 
-In collaboration with **ICMAM Lab Collaborative**, Ho Chi Minh City University of Technology (HCMUT), this project develops Physics-Informed Neural Network (PINN) frameworks for the mechanics and optimization of advanced composite structures.
+**Status:** Ongoing  
+**Collaboration:** ICMAM Lab Collaborative, Ho Chi Minh City University of Technology (HCMUT)
 
-### Background & Motivation
-Laminated composite plates are widely utilized in aerospace, automotive, and marine engineering due to their high strength-to-weight and stiffness-to-weight ratios. Analyzing and optimizing their stress distribution, deflection, and stability requires solving coupled partial differential equations (PDEs) under shear deformation theories.
+{% include figure.liquid loading="eager" path="assets/img/research/composite_laminate_topology_optimization.png" class="img-fluid rounded z-depth-1" alt="Setup, optimization loop and optimized topology of a laminated plate" caption="Topology optimization of a laminated plate with a physics-informed network (DPNN). Left: plate with a point load and clamped edges, parameterized by material constants, ply angles, and ply thicknesses. Centre: the optimization loop. Right: optimized topology for ply angles [0, 30, 60, 90] degrees." %}
 
-### Key Highlights
-- **First-order Shear Deformation Theory (FSDT):** Formulated loss functions directly embedding the kinematic relations, equilibrium equations, and boundary conditions derived from FSDT.
-- **Structural Analysis via PINN:** Accurately predicted transverse deflections, in-plane stresses, and interlaminar shear stresses across multidirectional laminates without traditional mesh generation.
-- **Laminate Stacking Sequence Optimization:** Established neural-based inverse optimization schemes to identify optimal fiber orientations and layer thickness distributions for targeted stiffness and buckling capacity.
+### Problem
+Laminated composite plates are widely used where high strength-to-weight and stiffness-to-weight ratios matter. Analyzing and optimizing their deflection, stress, and stability means solving coupled partial differential equations under shear-deformation theories, usually with mesh-based solvers.
+
+### Approach
+- **First-order shear deformation theory (FSDT).** The kinematic relations, equilibrium equations, and boundary conditions enter the loss function directly.
+- **Mesh-free structural analysis.** A physics-informed network predicts the response of multidirectional laminates without a mesh.
+- **Topology optimization.** The network is embedded in an optimization loop that updates the material layout until it converges to an optimized topology for a given stacking sequence, as shown above.

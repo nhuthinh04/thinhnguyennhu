@@ -1,19 +1,22 @@
 ---
 layout: page
-title: Molecular Dynamics Simulation & AI for DNA Origami
-description: Coarse-grained molecular dynamics simulations and deep learning for the structural prediction and inverse design of DNA origami nanostructures at AiRA Lab.
-img: assets/img/1.jpg
+title: Molecular Dynamics Simulation and AI for DNA Origami
+description: Coarse-grained molecular dynamics and learning-based models for the structural prediction and inverse design of DNA origami.
+img: assets/img/research/dna_origami_workflow.png
 importance: 4
-category: Research
+category: AI for Science and Engineering
 giscus_comments: false
 ---
 
-At **AiRA Lab**, Hanoi University of Science and Technology (HUST), this research explores the intersection of molecular nanotechnology, biophysics, and machine learning for the automated design and simulation of DNA origami.
+**Status:** Ongoing  
+**Affiliation:** AiRA Lab, HUST
 
-### Background & Motivation
-DNA origami enables the programmable nanoscale self-assembly of complex 2D and 3D geometries by folding long single-stranded DNA scaffold strands using hundreds of short oligonucleotide "staple" strands. Understanding the mechanical stability, conformational flexibility, and dynamic response of these nanostructures requires multiscale simulation and modern predictive modeling.
+{% include figure.liquid loading="eager" path="assets/img/research/dna_origami_workflow.png" class="img-fluid rounded z-depth-1" alt="Schematic of the DNA origami design, simulation and learning pipeline" caption="Research workflow. Conceptual schematic, not simulation output." %}
 
-### Key Highlights
-- **Computer-Aided Nanostructure Design:** Designed intricate DNA origami architectures utilizing **cadnano** and converted geometrical lattices for simulation via **tacoxDNA**.
-- **Coarse-Grained Molecular Dynamics:** Performed coarse-grained MD simulations using **oxDNA** to capture thermodynamic fluctuations, base-pairing energies, hybridization kinetics, and structural flexibility.
-- **AI-Driven Property Prediction & Inverse Design:** Investigating deep learning and generative modeling architectures to predict equilibrium conformations, mechanical stiffness, and thermal stability directly from sequence and staple routing, reducing computational bottlenecks in nanodesign.
+### Problem
+DNA origami folds a long scaffold strand with hundreds of short staple strands into programmable nanoscale shapes. Predicting the stability, flexibility, and dynamics of a design needs multiscale simulation, which is slow to run for every candidate.
+
+### Approach
+- **Design.** Nanostructures are designed in cadnano and converted for simulation with tacoxDNA.
+- **Coarse-grained molecular dynamics.** oxDNA simulations capture thermal fluctuations, base-pairing energies, hybridization kinetics, and structural flexibility.
+- **Learning-based prediction and inverse design.** I am investigating deep learning and generative models that predict equilibrium conformations, stiffness, and thermal stability from sequence and staple routing, to reduce the simulation cost of nanodesign.

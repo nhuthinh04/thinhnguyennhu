@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Projects
+title: Research
 permalink: /projects/
-description: A showcase of my research and engineering projects in Physics-Informed Machine Learning, robotics, and scientific computing.
+description: Research projects on physics-informed machine learning, origami metamaterials, and scientific computing.
 nav: true
-nav_order: 2
-display_categories: [Research]
+nav_order: 1
+display_categories: [Origami Metamaterials, AI for Science and Engineering, Robotics and Control]
 horizontal: false
 ---
 

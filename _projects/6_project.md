@@ -1,20 +1,25 @@
 ---
 layout: page
 title: Magnetically Actuated Kresling Origami Dynamics
-description: Spatial dynamic modeling and numerical simulation of magnetically actuated Kresling origami via a bar-and-hinge framework and Newton-Physics engine at Origami Technology Lab (HUST).
-img: assets/img/7.jpg
+description: Spatial dynamic modeling of magnetically actuated Kresling origami with a bar-and-hinge framework and the Newton-Physics engine.
+img: assets/img/publication_preview/kresling_magnetic_actuation.png
 importance: 3
-category: Research
+category: Origami Metamaterials
 related_publications: true
 ---
 
-Conducted at the **Origami Technology Lab**, Hanoi University of Science and Technology (HUST), this research investigates the spatial dynamics of magnetically responsive origami metamaterials.
+**Status:** In preparation for ICOMMA 2027 · {% cite nguyen2026spatial %}  
+**Affiliation:** Origami Technology Lab, HUST
 
-### Background & Motivation
-Origami structures, particularly Kresling cylinders, possess coupled axial and rotational motions with programmable bistable and multistable energy landscapes. By embedding magnetic moments into origami facets, wireless, untethered, and rapid actuation can be achieved via applied external magnetic fields. Modeling the full 3D spatial multi-body dynamics under magnetic torques requires robust structural representations and high-performance physics engines.
+{% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_magnetic_actuation.png" class="img-fluid rounded z-depth-1" alt="Schematic of bar-and-hinge model and magnetised Kresling origami" caption="Bar-and-hinge representation and magnetic actuation. Conceptual schematic, not simulation output." %}
 
-### Key Highlights
-- **Spatial Bar-and-Hinge Framework:** Formulated a spatial bar-and-hinge structural network capturing panel stretching, facet bending, and crease folding stiffness to represent continuous deformations of origami facets.
-- **Magnetic Actuation Formulation:** Modeled magnetic torque and force interactions between distributed magnetic moments and dynamic external magnetic fields.
-- **Open-Source Newton-Physics Environment:** Implemented numerical dynamic simulations within the open-source **Newton-Physics** simulation engine, capturing rapid snapping transitions, dynamic deployment, and multistable state switching.
-- **Conference Publication:** Ongoing research targeted for the *International Conference on Modern Mechanics and Applications (ICOMMA 2027)*: *"Spatial Dynamic Modeling of Magnetically Actuated Kresling Origami: A Bar-and-Hinge Framework"*.
+### Problem
+Embedding magnetic moments in origami facets allows wireless, untethered, and fast actuation by an external field. Modeling the resulting three-dimensional multi-body dynamics requires a structural model that is accurate enough for folding and fast enough for dynamic simulation.
+
+### Approach
+- **Spatial bar-and-hinge network.** Panel stretching, facet bending, and crease folding are represented by bars and hinges.
+- **Magnetic actuation.** Torques and forces from distributed magnetic moments in a time-varying external field are coupled to the structural model.
+- **Newton-Physics simulation.** The model is implemented in the open-source Newton-Physics engine to study snapping transitions, dynamic deployment, and switching between stable states.
+
+### Outcome
+Work in progress, targeted at the International Conference on Modern Mechanics and Applications (ICOMMA 2027): {% cite nguyen2026spatial %}.

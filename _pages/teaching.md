@@ -2,9 +2,9 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Teaching assistantships and academic course materials.
-nav: false
-nav_order: 6
+description: Teaching assistantship in AI for Science and Engineering at HUST.
+nav: true
+nav_order: 3
 ---
 
 ### Teaching Assistant

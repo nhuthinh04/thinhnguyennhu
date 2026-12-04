@@ -1,18 +1,25 @@
 ---
 layout: page
 title: Global Dynamics and Bifurcation of Kresling Origami
-description: Comprehensive analysis of nonlinear dynamics, multi-parameter energy frameworks, and bifurcation behaviors of Kresling origami under harmonic excitation.
-img: assets/img/6.jpg
+description: Nonlinear dynamics, energy frameworks, and bifurcation behavior of Kresling origami under harmonic excitation.
+img: assets/img/publication_preview/kresling_nonlinear_dynamics.png
 importance: 2
-category: Research
+category: Origami Metamaterials
 related_publications: true
 ---
 
-This research explores the complex dynamic behaviors of Kresling origami structures under dynamic harmonic loading.
+**Status:** Published: {% cite nguyen2025dynamic %} · Submitted preprint: {% cite nguyen2026comprehensive %}  
+**Affiliation:** Origami Technology Lab, HUST
 
-### Key Highlights
-- **Five-Parameter Energy Framework:** Formulated an analytical energy framework capturing coupled axial-torsional strain energy and multistable transitions.
-- **Nonlinear Dynamics Simulation:** Investigated large-amplitude oscillations, intra-well vs. inter-well jumping, and chaotic responses under various frequency and amplitude conditions.
-- **Bifurcation & Phase Space Analysis:** Constructed phase portraits, Poincaré maps, and bifurcation diagrams to map regions of stability and chaos.
+{% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_nonlinear_dynamics.png" class="img-fluid rounded z-depth-1" alt="Schematic of bistable energy landscape, phase portrait and Poincare section" caption="Generic forced double-well oscillator, integrated numerically for illustration. These are not results from the cited papers." %}
 
-Check out our related publications: {% cite nguyen2026comprehensive %} and {% cite nguyen2025dynamic %}.
+### Problem
+A bistable or multistable Kresling cell can stay within one energy well or jump between wells when driven harmonically. Predicting when it does so, and when the response becomes chaotic, is essential for using these structures as dynamic metamaterials and mechanical logic elements.
+
+### Approach
+- **Five-parameter energy framework.** An analytical energy formulation captures the coupled axial and torsional strain energy and the multistable transitions.
+- **Nonlinear dynamic simulation.** Large-amplitude oscillations, intra-well versus inter-well motion, and chaotic responses are studied across forcing frequencies and amplitudes.
+- **Bifurcation and phase-space analysis.** Phase portraits, Poincaré maps, and bifurcation diagrams delimit regions of stable and chaotic behavior.
+
+### Outcome
+The energy framework was presented at ICEMA25 ({% cite nguyen2025dynamic %}), and the global-dynamics and bifurcation analysis is available as a preprint ({% cite nguyen2026comprehensive %}).
