@@ -17,21 +17,33 @@ selected_papers: false # publications live on their own page
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5
+  enabled: false # news is rendered explicitly below, right after the introduction
 ---
 
 <style>
   figure.hl { width: 80%; margin: 0.8rem auto 1.4rem; }
   figure.hl img, figure.hl video { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--global-divider-color); border-radius: 4px; }
   figure.hl figcaption { margin-top: 0.4rem; font-size: 0.85rem; color: var(--global-text-color-light); }
+  .ac-news { list-style: none; padding: 0; margin: 0 0 0.4rem; }
+  .ac-news li { display: flex; gap: 1rem; margin-bottom: 0.45rem; }
+  .ac-news .d { flex: 0 0 5.2rem; font-weight: 600; font-size: 0.92rem; }
   .hl-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin: -0.4rem 0 0.6rem; }
 </style>
 
 I am an AI researcher working at the interface of **physics-informed machine learning** and **computational mechanics**. I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at [AiRA Lab](https://aira-hust.github.io/AiRA/), Hanoi University of Science and Technology (HUST). I build learning-based models that are constrained by the governing physics, so that they can be used to understand, design, and control mechanical metamaterials. Kresling origami is my main testbed.
 
 I am seeking **Ph.D. positions and scholarships** in physics-informed and scientific machine learning, and I welcome contact from prospective advisors. [CV (PDF)]({{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [Email](mailto:nhuthinh2004@gmail.com)
+
+## News
+
+<ul class="ac-news">
+{%- assign news_items = site.news | sort: "date" | reverse %}
+{%- for item in news_items limit: 5 %}
+<li><span class="d">{{ item.date | date: "%b %Y" }}</span><span>{{ item.content | remove: "<p>" | remove: "</p>" | strip }}</span></li>
+{%- endfor %}
+</ul>
+
+<a href="{{ '/news/' | relative_url }}">All news</a>
 
 ## Research Interests
 
@@ -49,13 +61,13 @@ I am seeking **Ph.D. positions and scholarships** in physics-informed and scient
 A physics-informed neural network maps the axial displacement of a Kresling cell to the rotation of its top polygon. Training combines a target-energy loss with a physics loss on the equilibrium condition ∂U/∂φ, so that design parameters can be identified from a target energy curve.
 
 <figure class="hl">
-  <img src="{{ '/assets/img/research/thesis_kresling_pinn.png' | relative_url }}" alt="Kresling geometry, PINN architecture and loss function of the thesis work" loading="lazy">
+  <img src="{{ '/assets/img/research/thesis_kresling_pinn.png' | relative_url }}" alt="Kresling geometry, PINN architecture and loss function of the thesis work" data-zoomable loading="lazy">
   <figcaption>Kresling geometry, network architecture, and loss function.</figcaption>
 </figure>
 
 <figure class="hl">
   <video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
-  <figcaption>Evolution of the PINN during training.</figcaption>
+  <figcaption>Energy convergence (left) and the Kresling configuration (right) during PINN training.</figcaption>
 </figure>
 
 ### 2. Nonlinear Dynamics of Kresling Origami
@@ -65,13 +77,13 @@ A physics-informed neural network maps the axial displacement of a Kresling cell
 Forced vibration of a Kresling cell, modeled with springs and dampers. A backbone-interpolated cell mapping method and the shooting method give bifurcation diagrams, phase portraits, and basins of attraction.
 
 <figure class="hl">
-  <img src="{{ '/assets/img/publication_preview/kresling_vibration.png' | relative_url }}" alt="Kresling vibration model, method, bifurcation diagram, phase portraits and basins of attraction" loading="lazy">
+  <img src="{{ '/assets/img/publication_preview/kresling_vibration.png' | relative_url }}" alt="Kresling vibration model, method, bifurcation diagram, phase portraits and basins of attraction" data-zoomable loading="lazy">
   <figcaption>Model, method, bifurcation diagram, phase portraits, and basins of attraction.</figcaption>
 </figure>
 
 <figure class="hl">
   <video src="{{ '/assets/video/kresling_forced_vibration.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
-  <figcaption>Forced vibration of the Kresling structure.</figcaption>
+  <figcaption>3D simulation of the Kresling structure (left) and its axial height over time under harmonic excitation (right).</figcaption>
 </figure>
 
 ### 3. Multiple Kresling Designs for One Target Energy Curve
@@ -81,7 +93,7 @@ Forced vibration of a Kresling cell, modeled with springs and dampers. A backbon
 A multi-branch physics-informed neural network recovers several distinct Kresling designs that share one target energy curve, shown here for polygons with n = 5 to 12 sides.
 
 <figure class="hl">
-  <img src="{{ '/assets/img/publication_preview/kresling_pinn_journal.png' | relative_url }}" alt="Kresling model, target energy curve and multiple designs from the multi-branch PINN" loading="lazy">
+  <img src="{{ '/assets/img/publication_preview/kresling_pinn_journal.png' | relative_url }}" alt="Kresling model, target energy curve and multiple designs from the multi-branch PINN" data-zoomable loading="lazy">
   <figcaption>Model, target energy curve, and the multiple designs found.</figcaption>
 </figure>
 
@@ -92,7 +104,7 @@ A multi-branch physics-informed neural network recovers several distinct Kreslin
 Topology optimization of laminated plates with a physics-informed network, based on first-order shear deformation theory.
 
 <figure class="hl">
-  <img src="{{ '/assets/img/research/composite_pinn.png' | relative_url }}" alt="Laminated plate setup, optimization loop and optimized topology" loading="lazy">
+  <img src="{{ '/assets/img/research/composite_pinn.png' | relative_url }}" alt="Laminated plate setup, optimization loop and optimized topology" data-zoomable loading="lazy">
   <figcaption>Laminated plate setup, optimization loop, and optimized topology for ply angles [0, 30, 60, 90] degrees.</figcaption>
 </figure>
 
@@ -104,7 +116,7 @@ A spatial bar-and-hinge model coupled with magnetic actuation, simulated in the 
 
 <figure class="hl">
   <video src="{{ '/assets/video/kresling_magnetic.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
-  <figcaption>Simulation of a magnetically actuated Kresling origami.</figcaption>
+  <figcaption>Simulation of a Kresling cell with a permanent magnet (moment m, pointing S → N) fixed to its top plate, under an external magnetic field.</figcaption>
 </figure>
 
 ## Education
@@ -112,7 +124,7 @@ A spatial bar-and-hinge model coupled with magnetic actuation, simulated in the 
 - **M.Sc., Mechatronics Engineering**, Hanoi University of Science and Technology (HUST), 11/2026 – present
 - **B.Sc., Mechatronics Engineering**, HUST, 10/2022 – 08/2026. GPA 3.69 / 4.0. Thesis: *Modeling and Inverse Design of Kresling Origami via Physics-Informed Neural Networks*
 
-**Honors and awards**
+### Honors and Awards
 
 - Certificate of Merit for Outstanding Graduate, HUST (University-wide; CPA > 3.6, Training Score > 90), 2026
 - VPMS Award for Graduation Thesis with Scientific Value, 2026

@@ -16,7 +16,7 @@ related_publications: true
 </div>
 
 <video src="{{ '/assets/video/kresling_forced_vibration.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata" style="display:block;width:80%;height:auto;margin:0 auto;border-radius:4px"></video>
-<p style="font-size:0.85rem;width:80%;margin:0.3rem auto 0"><em>Forced vibration of the Kresling structure.</em></p>
+<p style="font-size:0.85rem;width:80%;margin:0.3rem auto 1.5rem"><em>3D simulation of the Kresling structure (left) and its axial height over time under harmonic excitation (right).</em></p>
 
 ### Problem
 A multistable Kresling cell driven by a harmonic force can stay in one stable state, jump between states, or respond chaotically. Mapping these regimes is needed to use the cell as a dynamic metamaterial.

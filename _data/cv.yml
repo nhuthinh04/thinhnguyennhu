@@ -14,8 +14,7 @@ cv:
 
   address:
     street: Hanoi University of Science and Technology
-    city: Hanoi
-    region: Hanoi
+    city: Hanoi, Vietnam
     countryCode: VN
 
   sections:
@@ -60,7 +59,7 @@ cv:
 
       - company: ICMAM Lab Collaborative, Ho Chi Minh City University of Technology (HCMUT)
         position: Research Collaborator
-        location: Ho Chi Minh City, Vietnam
+        location: HCMC, Vietnam
         start_date: 2025-12-01
         end_date: present
         highlights:

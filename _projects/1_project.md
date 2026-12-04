@@ -25,4 +25,4 @@ A Kresling cell couples axial compression with rotation of its top polygon, and 
 
 ### Training animation
 <video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata" style="display:block;width:80%;height:auto;margin:0 auto;border-radius:4px"></video>
-<p style="font-size:0.85rem;width:80%;margin:0.3rem auto 0"><em>Evolution of the PINN during training.</em></p>
+<p style="font-size:0.85rem;width:80%;margin:0.3rem auto 1.5rem"><em>Energy convergence (left) and the Kresling configuration (right) during PINN training.</em></p>
