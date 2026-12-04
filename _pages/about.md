@@ -30,7 +30,7 @@ announcements:
   .hl-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin: -0.4rem 0 0.6rem; }
 </style>
 
-I am an AI researcher working at the interface of **physics-informed machine learning** and **computational mechanics**. I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at [AiRA Lab](https://aira-hust.github.io/AiRA/), Hanoi University of Science and Technology (HUST). I build learning-based models that are constrained by the governing physics, so that they can be used to understand, design, and control mechanical metamaterials. Kresling origami is my main testbed.
+I am an AI researcher working at the interface of **physics-informed machine learning** and **computational mechanics**. I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at [AiRA Lab](https://aira-hust.github.io/AiRA/), Hanoi University of Science and Technology (HUST). I build learning-based models that are constrained by the governing physics, so that they can be used to understand, design, and control structures and systems such as origami metamaterials, DNA origami nanotechnology, and composite structures.
 
 As a science-oriented person, my long-term vision is to develop intelligent systems and structures that learn from the fundamental principles of physics, biology, and engineering. My ultimate goal is to build physics-grounded AI models that enable the understanding, design, and control of next-generation smart systems.
 
