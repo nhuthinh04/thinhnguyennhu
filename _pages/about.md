@@ -69,6 +69,11 @@ Forced vibration of a Kresling cell, modeled with springs and dampers. A backbon
   <figcaption>Model, method, bifurcation diagram, phase portraits, and basins of attraction.</figcaption>
 </figure>
 
+<figure class="hl">
+  <video src="{{ '/assets/video/kresling_forced_vibration.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
+  <figcaption>Forced vibration of the Kresling structure.</figcaption>
+</figure>
+
 ### 3. Multiple Kresling Designs for One Target Energy Curve
 
 <p class="hl-meta">Submitted to a journal · 27 Nov 2026 · <a href="{{ '/projects/7_project/' | relative_url }}">details</a></p>

@@ -15,6 +15,9 @@ related_publications: true
 {% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_vibration.png" class="img-fluid rounded z-depth-1" alt="Kresling vibration model, method and results" caption="(a) Dynamic model with springs and dampers. (b) Solution method. (c) Bifurcation diagram versus forcing amplitude. (d) Phase portraits. (e) Basins of attraction." %}
 </div>
 
+<video src="{{ '/assets/video/kresling_forced_vibration.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata" style="display:block;width:80%;height:auto;margin:0 auto;border-radius:4px"></video>
+<p style="font-size:0.85rem;width:80%;margin:0.3rem auto 0"><em>Forced vibration of the Kresling structure.</em></p>
+
 ### Problem
 A multistable Kresling cell driven by a harmonic force can stay in one stable state, jump between states, or respond chaotically. Mapping these regimes is needed to use the cell as a dynamic metamaterial.
 
