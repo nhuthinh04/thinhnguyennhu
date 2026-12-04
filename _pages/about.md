@@ -51,7 +51,7 @@ As a science-oriented person, my long-term vision is to develop intelligent syst
 
 - **Applied machine learning:** physics-informed machine learning (PIML) and generative AI for scientific discovery and inverse problems
 - **Structures:** inverse design and nonlinear dynamics of origami structures, and topology optimization of composite laminates through physics-informed learning
-- **Bio-physics:** molecular dynamics simulation and AI-driven design of DNA origami (oxDNA, cadnano, tacoxDNA)
+- **Bio-physics:** molecular dynamics (oxDNA, cadnano) and metadynamics, and machine learning for predicting and designing DNA origami structures
 
 ## Research Highlights
 

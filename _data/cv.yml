@@ -171,7 +171,7 @@ cv:
       - name: Molecular Dynamics
         level: Intermediate
         icon: fa-solid fa-dna
-        keywords: "Molecular Dynamics (MD) Simulation, cadnano, tacoxDNA, oxDNA"
+        keywords: "Molecular Dynamics (MD) Simulation, cadnano, oxDNA"
 
       - name: Mathematical Tools
         level: Advanced
