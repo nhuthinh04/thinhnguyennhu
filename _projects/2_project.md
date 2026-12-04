@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Global Dynamics and Bifurcation of Kresling Origami
-description: Nonlinear dynamics, energy frameworks, and bifurcation behavior of Kresling origami under harmonic excitation.
-img: assets/img/publication_preview/kresling_nonlinear_dynamics.png
+description: Forced vibration, bifurcation, and basins of attraction of Kresling origami.
+img: assets/img/publication_preview/kresling_vibration.png
 importance: 2
 category: Origami Metamaterials
 related_publications: true
@@ -11,15 +11,12 @@ related_publications: true
 **Status:** Published: {% cite nguyen2025dynamic %} · Submitted preprint: {% cite nguyen2026comprehensive %}  
 **Affiliation:** Origami Technology Lab, HUST
 
-{% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_nonlinear_dynamics.png" class="img-fluid rounded z-depth-1" alt="Schematic of bistable energy landscape, phase portrait and Poincare section" caption="Generic forced double-well oscillator, integrated numerically for illustration. These are not results from the cited papers." %}
+{% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_vibration.png" class="img-fluid rounded z-depth-1" alt="Kresling vibration model, method and results" caption="(a) Dynamic model with springs and dampers. (b) Solution method. (c) Bifurcation diagram versus forcing amplitude. (d) Phase portraits. (e) Basins of attraction." %}
 
 ### Problem
-A bistable or multistable Kresling cell can stay within one energy well or jump between wells when driven harmonically. Predicting when it does so, and when the response becomes chaotic, is essential for using these structures as dynamic metamaterials and mechanical logic elements.
+A multistable Kresling cell driven by a harmonic force can stay in one stable state, jump between states, or respond chaotically. Mapping these regimes is needed to use the cell as a dynamic metamaterial.
 
 ### Approach
-- **Five-parameter energy framework.** An analytical energy formulation captures the coupled axial and torsional strain energy and the multistable transitions.
-- **Nonlinear dynamic simulation.** Large-amplitude oscillations, intra-well versus inter-well motion, and chaotic responses are studied across forcing frequencies and amplitudes.
-- **Bifurcation and phase-space analysis.** Phase portraits, Poincaré maps, and bifurcation diagrams delimit regions of stable and chaotic behavior.
-
-### Outcome
-The energy framework was presented at ICEMA25 ({% cite nguyen2025dynamic %}), and the global-dynamics and bifurcation analysis is available as a preprint ({% cite nguyen2026comprehensive %}).
+- **Dynamic model.** Springs and dampers represent stretching and folding of the creases of a Kresling cell under a force F(t).
+- **Solution method.** A backbone-interpolated cell mapping method provides estimates, and the shooting method refines them into periodic solutions.
+- **Results.** The analysis produces a bifurcation diagram against forcing amplitude, phase portraits of coexisting responses, and basins of attraction.

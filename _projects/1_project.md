@@ -1,25 +1,26 @@
 ---
 layout: page
 title: Inverse Design of Kresling Origami via PINNs
-description: Modeling and multi-solution inverse design of Kresling origami using physics-informed neural networks.
-img: assets/img/publication_preview/kresling_inverse_design.png
+description: B.Sc. thesis on physics-informed inverse design of Kresling origami from a target energy curve.
+img: assets/img/research/thesis_kresling_pinn.png
 importance: 1
 category: Origami Metamaterials
 related_publications: true
 ---
 
-**Status:** B.Sc. graduation thesis (VPMS Award) · Published: {% cite vuong2026gradient %} · Related: {% cite nguyen2025dynamic %}  
+**Status:** B.Sc. graduation thesis (VPMS Award) · Related published work: {% cite vuong2026gradient %}  
 **Affiliation:** Origami Technology Lab and AiRA Lab, HUST
 
-{% include figure.liquid loading="eager" path="assets/img/publication_preview/kresling_inverse_design.png" class="img-fluid rounded z-depth-1" alt="Schematic of physics-informed inverse design of Kresling origami" caption="Workflow of physics-informed inverse design. Conceptual schematic, not experimental data." %}
+{% include figure.liquid loading="eager" path="assets/img/research/thesis_kresling_pinn.png" class="img-fluid rounded z-depth-1" alt="Kresling geometry, PINN architecture and loss function" caption="Kresling geometry (left), network architecture (top right), and loss function (bottom right)." %}
 
 ### Problem
-Kresling origami is a cylindrical pattern whose axial and rotational motions are coupled and whose energy landscape can be bistable or multistable. Designing a structure with a prescribed mechanical response is an inverse problem with no unique answer: many geometries can produce a similar target response, and classical optimization is expensive and sensitive to initialization.
+A Kresling cell couples axial compression with rotation of its top polygon, and its elastic energy can be monostable or bistable. Choosing the design parameters that reproduce a desired energy curve is an inverse problem.
 
 ### Approach
-- **Neural surrogate.** A network maps design parameters to the mechanical response, replacing repeated numerical evaluation.
-- **Physics-informed loss.** Kinematic constraints, equilibrium conditions, and elastic strain energy enter the training objective, so that predictions stay physically admissible.
-- **Gradient-based inverse design.** Gradients through the surrogate are used to search for geometries that meet target stiffness, bistability, and energy-absorption profiles, and to recover multiple admissible solutions rather than a single one.
+- **Network.** The input is the axial displacement u. Two hidden layers with Tanh activation and a Sigmoid output give the rotation angle φ of the top polygon. The number of polygon sides n is fixed.
+- **Design parameters.** The stiffness parameters k<sub>r</sub> and k<sub>s</sub> and the geometric parameters θ<sub>0</sub> and r are treated as the quantities to identify.
+- **Loss.** A target-energy loss compares the model energy with the target curve. A physics loss penalizes ∂U/∂φ, the equilibrium condition, and the total loss combines both terms with weights.
 
-### Outcome
-The surrogate-based inverse design framework is published as {% cite vuong2026gradient %}. The physics-informed formulation is the subject of my B.Sc. thesis.
+### Training animation
+<video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata" style="width:100%;height:auto;border-radius:4px"></video>
+<p style="font-size:0.85rem"><em>Evolution of the PINN during training.</em></p>
