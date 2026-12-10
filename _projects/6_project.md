@@ -8,25 +8,6 @@ category: Origami Metamaterials
 related_publications: true
 ---
 
-<style>
-  /* Reserve space for lazy-loaded videos so the page does not jump when they load. */
-  video[data-src*="kresling_forced_vibration"] { aspect-ratio: 1536 / 540; }
-  video[data-src*="kresling_pinn_training"] { aspect-ratio: 2 / 1; }
-  video[data-src*="kresling_single"], video[data-src*="kresling_array"], video[data-src*="kresling_stack"] { aspect-ratio: 700 / 640; }
-</style>
-
-<script>
-  // Load videos only when they scroll near the viewport (saves bandwidth on first load).
-  document.addEventListener("DOMContentLoaded", function () {
-    var vids = document.querySelectorAll("video[data-src]");
-    function load(v) { v.src = v.dataset.src; v.removeAttribute("data-src"); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-    if (!("IntersectionObserver" in window)) { vids.forEach(load); return; }
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); load(e.target); } }); }, { rootMargin: "300px" });
-    vids.forEach(function (v) { io.observe(v); });
-  });
-</script>
-
-
 **Status:** In preparation for ICOMMA 2027 · {% cite nguyen2026spatial %}  
 **Affiliation:** Origami Technology Lab, HUST
 
@@ -42,17 +23,17 @@ related_publications: true
 **Single cell**
 
 <div class="vgrid">
-  <figure><video data-src="{{ '/assets/video/kresling_single_pulse.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Single cell, bistable switching. Two field pulses (B = 85 mT along y, then B = (70, −49) mT) take the cell open → folded → open.</figcaption></figure>
-  <figure><video data-src="{{ '/assets/video/kresling_single_rotating.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Single cell under a rotating field: the cell oscillates around its folded state.</figcaption></figure>
-  <figure><video data-src="{{ '/assets/video/kresling_single_inplane.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Single cell under an in-plane rotating field: the top plate tilts and the cell bends in 3D.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_single_pulse.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Single cell, bistable switching. Two field pulses (B = 85 mT along y, then B = (70, −49) mT) take the cell open → folded → open.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_single_rotating.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Single cell under a rotating field: the cell oscillates around its folded state.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_single_inplane.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Single cell under an in-plane rotating field: the top plate tilts and the cell bends in 3D.</figcaption></figure>
 </div>
 
 **Arrays and stacks**
 
 <div class="vgrid">
-  <figure><video data-src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Array of four cells with moment directions μ = 0°, 45°, 90°, 135°. Nine field pulses fold or open each cell selectively.</figcaption></figure>
-  <figure><video data-src="{{ '/assets/video/kresling_stack_2layer.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Stack of two layers with a 135° moment offset. The layers twist in opposite directions and are addressed independently (states 00 to 11).</figcaption></figure>
-  <figure><video data-src="{{ '/assets/video/kresling_array_2x2.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Two columns by two layers with the moment rotated by φ = 150° between columns. All four layers are controlled separately.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Array of four cells with moment directions μ = 0°, 45°, 90°, 135°. Nine field pulses fold or open each cell selectively.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_stack_2layer.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Stack of two layers with a 135° moment offset. The layers twist in opposite directions and are addressed independently (states 00 to 11).</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_array_2x2.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Two columns by two layers with the moment rotated by φ = 150° between columns. All four layers are controlled separately.</figcaption></figure>
 </div>
 
 ### Problem

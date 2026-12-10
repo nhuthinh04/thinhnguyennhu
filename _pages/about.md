@@ -12,34 +12,15 @@ announcements:
 ---
 
 <style>
-  /* Reserve space for lazy-loaded videos so the page does not jump when they load. */
-  video[data-src*="kresling_forced_vibration"] { aspect-ratio: 1536 / 540; }
-  video[data-src*="kresling_pinn_training"] { aspect-ratio: 2 / 1; }
-  video[data-src*="kresling_single"], video[data-src*="kresling_array"], video[data-src*="kresling_stack"] { aspect-ratio: 700 / 640; }
-</style>
-
-<script>
-  // Load videos only when they scroll near the viewport (saves bandwidth on first load).
-  document.addEventListener("DOMContentLoaded", function () {
-    var vids = document.querySelectorAll("video[data-src]");
-    function load(v) { v.src = v.dataset.src; v.removeAttribute("data-src"); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-    if (!("IntersectionObserver" in window)) { vids.forEach(load); return; }
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); load(e.target); } }); }, { rootMargin: "300px" });
-    vids.forEach(function (v) { io.observe(v); });
-  });
-</script>
-
-
-<style>
   /* Hero */
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 2.2rem; align-items: start; margin: 0.4rem 0 2rem; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 2.2rem; align-items: center; margin: 0.4rem 0 2rem; }
   .hero-text p { margin-bottom: 0.9rem; }
   .hero-text .lead { font-size: 1.1rem; line-height: 1.6; }
   .hero-photo { order: 2; }
   .hero-img picture { display: block; }
   .hero-img figure { margin: 0; }
   .hero-img img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 4px; }
-  .hero-affil { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.5; color: var(--global-text-color-light); }
+  .hero-affil { margin-top: 0.5rem; font-size: 0.82rem; line-height: 1.4; color: var(--global-text-color-light); }
   .hero-links a { margin-right: 1.2rem; }
   @media (max-width: 720px) {
     .hero { grid-template-columns: 1fr; gap: 1rem; }
@@ -85,7 +66,7 @@ announcements:
     <div class="hero-img">
       {% include figure.liquid loading="eager" path="assets/img/prof_pic.jpg" alt="Thinh Nguyen-Nhu" cache_bust=true %}
     </div>
-    <div class="hero-affil">AiRA Lab<br>Hanoi University of Science and Technology<br>Hanoi, Vietnam</div>
+    <div class="hero-affil">AiRA Lab, HUST · Hanoi, Vietnam</div>
   </div>
 </div>
 
@@ -146,7 +127,7 @@ A physics-informed neural network maps the axial displacement of a Kresling cell
 </figure>
 
 <figure class="hl">
-  <video data-src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video>
+  <video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
   <figcaption>Energy convergence (left) and the Kresling configuration (right) during PINN training.</figcaption>
 </figure>
 
@@ -162,7 +143,7 @@ Forced vibration of a Kresling cell, modeled with springs and dampers. A backbon
 </figure>
 
 <figure class="hl">
-  <video data-src="{{ '/assets/video/kresling_forced_vibration.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video>
+  <video src="{{ '/assets/video/kresling_forced_vibration.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
   <figcaption>3D simulation of the Kresling structure (left) and its axial height over time under harmonic excitation (right).</figcaption>
 </figure>
 
@@ -195,8 +176,8 @@ Topology optimization of laminated plates with a physics-informed network, based
 A spatial bar-and-hinge model coupled with magnetic actuation, simulated in the open-source Newton-Physics engine. Pulsed fields can address individual cells in arrays and stacks.
 
 <div class="vgrid two">
-  <figure><video data-src="{{ '/assets/video/kresling_single_pulse.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Single cell switching between open and folded states under two field pulses.</figcaption></figure>
-  <figure><video data-src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="none"></video><figcaption>Array of four cells with different moment directions, each addressed selectively.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_single_pulse.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Single cell switching between open and folded states under two field pulses.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Array of four cells with different moment directions, each addressed selectively.</figcaption></figure>
 </div>
 
 ## Education
