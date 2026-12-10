@@ -13,49 +13,40 @@ announcements:
 
 <style>
   /* Hero */
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 2.2rem; align-items: center; margin: 0.4rem 0 2.2rem; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 2.2rem; align-items: start; margin: 0.4rem 0 2rem; }
   .hero-text p { margin-bottom: 0.9rem; }
-  .hero-text .lead { font-size: 1.12rem; line-height: 1.6; }
+  .hero-text .lead { font-size: 1.1rem; line-height: 1.6; }
   .hero-photo { order: 2; }
   .hero-img picture { display: block; }
   .hero-img figure { margin: 0; }
-  .hero-img img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 18px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14); }
-  .hero-affil { margin-top: 0.8rem; text-align: center; font-size: 0.85rem; line-height: 1.5; color: var(--global-text-color-light); }
-  .hero-links { margin-top: 1.1rem; }
-  .hero-links a { display: inline-block; margin: 0 0.45rem 0.5rem 0; padding: 0.38rem 1rem; border: 1px solid var(--global-theme-color); border-radius: 999px; font-size: 0.9rem; text-decoration: none; transition: background 0.15s, color 0.15s; }
-  .hero-links a:hover { background: var(--global-theme-color); color: #fff; text-decoration: none; }
-  .hero-links a.primary { background: var(--global-theme-color); color: #fff; }
-  .hero-links a.primary:hover { opacity: 0.88; }
+  .hero-img img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 4px; }
+  .hero-affil { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.5; color: var(--global-text-color-light); }
+  .hero-links a { margin-right: 1.2rem; }
   @media (max-width: 720px) {
-    .hero { grid-template-columns: 1fr; gap: 1.2rem; }
+    .hero { grid-template-columns: 1fr; gap: 1rem; }
     .hero-photo { order: -1; }
-    .hero-img { width: 150px; margin: 0 auto; }
-    .hero-img img { border-radius: 50%; }
-    .hero-text .lead { font-size: 1.05rem; }
+    .hero-img { width: 140px; }
   }
 
   /* Section headings */
-  .post article h2 { margin-top: 2.4rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--global-divider-color); font-size: 1.6rem; }
+  .post article h2 { margin-top: 2.2rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--global-divider-color); font-size: 1.6rem; }
 
   /* Research direction */
-  .dir-flow { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; align-items: center; justify-content: center; margin: 0.9rem 0 1.2rem; }
-  .dir-flow span { padding: 0.25rem 0.75rem; border-radius: 999px; background: rgba(0, 0, 0, 0.045); font-size: 0.9rem; font-weight: 500; }
-  .dir-flow i { font-style: normal; color: var(--global-text-color-light); }
-  .dir-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1.2rem; }
-  .dir-card { padding: 0.95rem 1rem; border: 1px solid var(--global-divider-color); border-top: 3px solid var(--global-theme-color); border-radius: 8px; background: var(--global-card-bg-color, #fff); }
-  .dir-card.next { border-style: dashed; border-top-style: solid; }
-  .dir-card .tag { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--global-text-color-light); }
-  .dir-card .obj { margin: 0.15rem 0 0.45rem; font-weight: 600; font-size: 1.02rem; }
-  .dir-card .q { margin: 0; font-size: 0.9rem; line-height: 1.5; }
-  @media (max-width: 720px) { .dir-grid { grid-template-columns: 1fr; } }
+  .dir-flow { margin: 0.8rem 0 1rem; text-align: center; font-weight: 500; }
+  .dir-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 1.2rem; }
+  .dir-card { padding-top: 0.6rem; border-top: 1px solid var(--global-divider-color); }
+  .dir-card .tag { font-size: 0.8rem; color: var(--global-text-color-light); }
+  .dir-card .obj { margin: 0.1rem 0 0.35rem; font-weight: 600; }
+  .dir-card .q { margin: 0; font-size: 0.92rem; line-height: 1.5; }
+  @media (max-width: 720px) { .dir-grid { grid-template-columns: 1fr; gap: 1rem; } }
 
   /* News and highlights */
   figure.hl { width: 80%; margin: 0.8rem auto 1.4rem; }
   figure.hl img, figure.hl video { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--global-divider-color); border-radius: 4px; }
   figure.hl figcaption { margin-top: 0.4rem; font-size: 0.85rem; color: var(--global-text-color-light); }
   .ac-news { list-style: none; padding: 0; margin: 0 0 0.6rem; }
-  .ac-news li { display: flex; gap: 1rem; padding: 0.45rem 0; border-bottom: 1px dashed var(--global-divider-color); }
-  .ac-news .d { flex: 0 0 5.2rem; font-weight: 600; font-size: 0.92rem; color: var(--global-theme-color); }
+  .ac-news li { display: flex; gap: 1rem; margin-bottom: 0.45rem; }
+  .ac-news .d { flex: 0 0 5.2rem; font-weight: 600; font-size: 0.92rem; }
   .hl-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin: -0.4rem 0 0.6rem; }
 </style>
 
@@ -63,12 +54,7 @@ announcements:
   <div class="hero-text">
     <p class="lead">I am an AI researcher working on the <strong>computational design of complex, reconfigurable structures across scales</strong>, at the interface of <strong>physics-informed machine learning</strong> and <strong>computational mechanics</strong>.</p>
     <p>I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at <a href="https://aira-hust.github.io/AiRA/">AiRA Lab</a>, Hanoi University of Science and Technology (HUST). I build learning models constrained by the governing physics to understand, design, and control structures such as origami metamaterials, DNA origami, and composite laminates. My long-term goal is physics-grounded AI for the next generation of smart systems.</p>
-    <div class="hero-links">
-      <a class="primary" href="{{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}">CV (PDF)</a>
-      <a href="{{ '/publications/' | relative_url }}">Publications</a>
-      <a href="{{ '/blog/' | relative_url }}">Blog</a>
-      <a href="mailto:nhuthinh2004@gmail.com">Email</a>
-    </div>
+    <p class="hero-links"><a href="{{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}">CV (PDF)</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/blog/' | relative_url }}">Blog</a><a href="mailto:nhuthinh2004@gmail.com">Email</a></p>
   </div>
   <div class="hero-photo">
     <div class="hero-img">
@@ -99,7 +85,7 @@ announcements:
 
 Across scales I ask one question: how does a structure's geometry shape its energy landscape, and through it its dynamics and function? Inverse design asks the reverse.
 
-<div class="dir-flow"><span>Design</span><i>→</i><span>Structure</span><i>→</i><span>Energy landscape</span><i>→</i><span>Dynamics</span><i>→</i><span>Function</span></div>
+<p class="dir-flow">Design → Structure → Energy landscape → Dynamics → Function</p>
 
 <div class="dir-grid">
   <div class="dir-card">
@@ -112,8 +98,8 @@ Across scales I ask one question: how does a structure's geometry shape its ener
     <div class="obj">DNA origami</div>
     <p class="q">How do geometry and thermal fluctuations shape conformational energy landscapes?</p>
   </div>
-  <div class="dir-card next">
-    <div class="tag">Molecular · long-term</div>
+  <div class="dir-card">
+    <div class="tag">Molecular (long-term)</div>
     <div class="obj">Proteins</div>
     <p class="q">How can sequence and geometry be designed to produce desired structures and functions?</p>
   </div>

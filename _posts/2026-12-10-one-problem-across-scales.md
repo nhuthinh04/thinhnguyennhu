@@ -1,7 +1,7 @@
 ---
 layout: post
 title: One problem across scales
-date: 2026-12-10 20:00:00+0700
+date: 2026-12-10 09:00:00+0700
 description: Why I study Kresling origami, DNA origami, and (eventually) proteins as the same kind of problem, and how I plan to learn them in order.
 tags: research energy-landscape inverse-design
 categories: research
