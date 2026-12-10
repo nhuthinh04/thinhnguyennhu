@@ -47,6 +47,12 @@ announcements:
   .ac-news { list-style: none; padding: 0; margin: 0 0 0.6rem; }
   .ac-news li { display: flex; gap: 1rem; margin-bottom: 0.45rem; }
   .ac-news .d { flex: 0 0 5.2rem; font-weight: 600; font-size: 0.92rem; }
+  .vgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 0.8rem 0 1.4rem; }
+  .vgrid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vgrid figure { margin: 0; }
+  .vgrid video { display: block; width: 100%; height: auto; border-radius: 4px; }
+  .vgrid figcaption { margin-top: 0.35rem; font-size: 0.8rem; line-height: 1.4; color: var(--global-text-color-light); }
+  @media (max-width: 720px) { .vgrid, .vgrid.two { grid-template-columns: 1fr; } }
   .hl-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin: -0.4rem 0 0.6rem; }
 </style>
 
@@ -169,10 +175,10 @@ Topology optimization of laminated plates with a physics-informed network, based
 
 A spatial bar-and-hinge model coupled with magnetic actuation, simulated in the open-source Newton-Physics engine. Pulsed fields can address individual cells in arrays and stacks.
 
-<figure class="hl">
-  <video src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
-  <figcaption>Array of four Kresling cells with different magnetic moment directions; field pulses fold or open each cell selectively.</figcaption>
-</figure>
+<div class="vgrid two">
+  <figure><video src="{{ '/assets/video/kresling_single_pulse.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Single cell switching between open and folded states under two field pulses.</figcaption></figure>
+  <figure><video src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Array of four cells with different moment directions, each addressed selectively.</figcaption></figure>
+</div>
 
 ## Education
 
