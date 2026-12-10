@@ -30,7 +30,7 @@ announcements:
   .hl-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin: -0.4rem 0 0.6rem; }
 </style>
 
-I am an AI researcher working at the interface of **physics-informed machine learning** and **computational mechanics**. I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at [AiRA Lab](https://aira-hust.github.io/AiRA/), Hanoi University of Science and Technology (HUST). I build learning-based models that are constrained by the governing physics, so that they can be used to understand, design, and control structures and systems such as origami metamaterials, DNA origami nanotechnology, and composite structures.
+I am an AI researcher working on the **computational design of complex, reconfigurable structures across scales**, at the interface of **physics-informed machine learning** and **computational mechanics**. I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at [AiRA Lab](https://aira-hust.github.io/AiRA/), Hanoi University of Science and Technology (HUST). I build learning-based models that are constrained by the governing physics, so that they can be used to understand, design, and control structures and systems such as origami metamaterials, DNA origami nanotechnology, and composite structures.
 
 As a science-oriented person, my long-term vision is to develop intelligent systems and structures that learn from the fundamental principles of physics, biology, and engineering. My ultimate goal is to build physics-grounded AI models that enable the understanding, design, and control of next-generation smart systems.
 
@@ -51,7 +51,21 @@ As a science-oriented person, my long-term vision is to develop intelligent syst
 
 - **Applied machine learning:** physics-informed machine learning (PIML) and generative AI for scientific discovery and inverse problems
 - **Structures:** inverse design and nonlinear dynamics of origami structures, and topology optimization of composite laminates through physics-informed learning
-- **Bio-physics:** molecular dynamics (oxDNA, cadnano) and metadynamics, and machine learning for predicting and designing DNA origami structures
+- **Bio-physics:** molecular dynamics (oxDNA, cadnano) and metadynamics, statistical mechanics of energy landscapes, and machine learning for predicting and designing DNA origami structures
+
+## Research Direction
+
+Across scales I study the same problem: how a structure's geometry shapes its energy landscape, and through it its dynamics and function. The reverse direction, inverse design, asks which structure produces a desired function.
+
+<p style="text-align:center"><strong>Design → Structure → Energy landscape → Dynamics → Function</strong></p>
+
+| Scale | Object | Guiding question |
+| ----- | ------ | ---------------- |
+| Macro | Kresling origami, composite laminates | How does geometry create multistability and nonlinear dynamics? |
+| Nano | DNA origami | How do geometry and thermal fluctuations shape conformational energy landscapes? |
+| Molecular (long-term) | Proteins | How can sequence and geometry be designed to produce desired structures and functions? |
+
+My current thesis-level work centers on Kresling origami: can learning-assisted inverse design find structures with target nonlinear and reconfigurable dynamics? I am extending the same pipeline (geometry, simulation, surrogate model, inverse design) to the molecular scale with coarse-grained oxDNA simulations. See the [blog]({{ '/blog/' | relative_url }}) for occasional notes on this thread.
 
 ## Research Highlights
 

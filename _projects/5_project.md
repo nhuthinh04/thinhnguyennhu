@@ -9,6 +9,7 @@ giscus_comments: false
 ---
 
 **Status:** Ongoing  
+**Funding:** Nafosted project (Composite PINN)  
 **Collaboration:** ICMAM Lab Collaborative, Ho Chi Minh City University of Technology (HCMUT)
 
 <div style="width:80%;margin:0 auto">
