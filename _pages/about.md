@@ -62,8 +62,7 @@ announcements:
 <div class="hero">
   <div class="hero-text">
     <p class="lead">I am an AI researcher working on the <strong>computational design of complex, reconfigurable structures across scales</strong>, at the interface of <strong>physics-informed machine learning</strong> and <strong>computational mechanics</strong>.</p>
-    <p>I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at <a href="https://aira-hust.github.io/AiRA/">AiRA Lab</a>, Hanoi University of Science and Technology (HUST). I build learning-based models that are constrained by the governing physics, so that they can be used to understand, design, and control structures and systems such as origami metamaterials, DNA origami nanotechnology, and composite structures.</p>
-    <p>As a science-oriented person, my long-term vision is to develop intelligent systems and structures that learn from the fundamental principles of physics, biology, and engineering. My ultimate goal is to build physics-grounded AI models that enable the understanding, design, and control of next-generation smart systems.</p>
+    <p>I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at <a href="https://aira-hust.github.io/AiRA/">AiRA Lab</a>, Hanoi University of Science and Technology (HUST). I build learning models constrained by the governing physics to understand, design, and control structures such as origami metamaterials, DNA origami, and composite laminates. My long-term goal is physics-grounded AI for the next generation of smart systems.</p>
     <div class="hero-links">
       <a class="primary" href="{{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}">CV (PDF)</a>
       <a href="{{ '/publications/' | relative_url }}">Publications</a>
@@ -98,7 +97,7 @@ announcements:
 
 ## Research Direction
 
-Across scales I study the same problem: how a structure's geometry shapes its energy landscape, and through it its dynamics and function. The reverse direction, inverse design, asks which structure produces a desired function.
+Across scales I ask one question: how does a structure's geometry shape its energy landscape, and through it its dynamics and function? Inverse design asks the reverse.
 
 <div class="dir-flow"><span>Design</span><i>→</i><span>Structure</span><i>→</i><span>Energy landscape</span><i>→</i><span>Dynamics</span><i>→</i><span>Function</span></div>
 
@@ -120,7 +119,7 @@ Across scales I study the same problem: how a structure's geometry shapes its en
   </div>
 </div>
 
-My current thesis-level work centers on Kresling origami: can learning-assisted inverse design find structures with target nonlinear and reconfigurable dynamics? I am extending the same pipeline (geometry, simulation, surrogate model, inverse design) to the molecular scale with coarse-grained oxDNA simulations. See the [blog]({{ '/blog/' | relative_url }}) for occasional notes on this thread.
+Current focus: learning-assisted inverse design of Kresling origami, extended to the molecular scale with coarse-grained oxDNA simulations. [Read the full story on the blog]({{ '/blog/2026/one-problem-across-scales/' | relative_url }}).
 
 ## Research Highlights
 
