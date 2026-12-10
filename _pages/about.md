@@ -167,11 +167,11 @@ Topology optimization of laminated plates with a physics-informed network, based
 
 <p class="hl-meta">In preparation for ICOMMA 2027 · <a href="{{ '/projects/6_project/' | relative_url }}">details</a></p>
 
-A spatial bar-and-hinge model coupled with magnetic actuation, simulated in the open-source Newton-Physics engine.
+A spatial bar-and-hinge model coupled with magnetic actuation, simulated in the open-source Newton-Physics engine. Pulsed fields can address individual cells in arrays and stacks.
 
 <figure class="hl">
-  <video src="{{ '/assets/video/kresling_magnetic.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
-  <figcaption>Simulation of a Kresling cell with a permanent magnet (moment m, pointing S → N) fixed to its top plate, under an external magnetic field.</figcaption>
+  <video src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
+  <figcaption>Array of four Kresling cells with different magnetic moment directions; field pulses fold or open each cell selectively.</figcaption>
 </figure>
 
 ## Education
