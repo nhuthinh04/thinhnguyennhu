@@ -23,17 +23,21 @@ and, in the direction I care about most, its reverse:
 
 > Desired function → Inverse design → Structure
 
-A Kresling cell has two stable configurations because its elastic energy has two minima. A DNA origami device, or a protein, has several conformational states because its free-energy landscape has several basins. The physics and the scale differ, but in both cases **a structure moves on an energy landscape**, and design means shaping that landscape.
+A bistable Kresling cell has two stable configurations because its elastic energy has two local minima. A DNA origami device, or a protein, has several conformational states because its free-energy landscape has several basins. The physics and the scale differ, but in both cases **a structure moves on an energy landscape**, and design means shaping that landscape.
 
 I find this framing useful because it tells me what carries over from one scale to the next, and what is genuinely new.
 
 ## Scale 1: Kresling origami (macro)
 
-A Kresling cell couples axial compression with rotation of its top polygon. Its elastic energy can have one minimum (monostable) or two (bistable), depending on stiffness and geometry. That single fact explains most of what makes the structure interesting: snap-through, reconfiguration, and rich nonlinear response under forcing.
+A Kresling cell couples axial compression with rotation of its top polygon, so its elastic energy $U(u, \varphi)$ depends on two coordinates: the axial displacement $u$ and the rotation $\varphi$. The stable configurations are the local minima of this energy, where $\partial U/\partial u = \partial U/\partial \varphi = 0$ and the second derivatives are positive.
+
+How many minima there are is a design choice, not a property of every Kresling cell. The number depends on the geometry (the initial twist angle $\theta_0$, the number of polygon sides $n$, the radius $r$) and on the stiffness of the creases. A cell can be monostable or bistable. For example, a cell with $n = 8$ and $\theta_0 = 60^\circ$ has a single stable state, while a hexagonal cell ($n = 6$, $\theta_0 = 30^\circ$, $r = 30$ mm) has two stable states: fully deployed, and a compact state at about 29% of the deployed height with a twist of about $55^\circ$.
+
+The presence of several minima, and the barrier between them, explains much of what makes the structure interesting: snap-through, reconfiguration, and rich nonlinear response under forcing.
 
 My work here has two sides.
 
-**Dynamics.** Under harmonic excitation, a multistable cell can stay in one state, jump between states, or respond chaotically. With a spring-and-damper model, a cell-mapping method, and the shooting method, we map these regimes with bifurcation diagrams, phase portraits, and basins of attraction.
+**Dynamics.** Under harmonic excitation, a multistable cell can stay in one state, jump between states, or respond chaotically. With a spring-and-damper model, a cell-mapping method, and the shooting method, we map these regimes with bifurcation diagrams, phase portraits, and basins of attraction. Several attractors can coexist for the same forcing, and some transient motions look periodic for hundreds of periods before they settle.
 
 **Inverse design.** Given a target energy curve, which design parameters reproduce it? In my B.Sc. thesis a physics-informed neural network takes the axial displacement $u$ and predicts the rotation $\varphi$. The loss combines a target-energy term with a physics term that penalizes the equilibrium condition $\partial U / \partial \varphi$, so the design parameters can be identified from the curve.
 

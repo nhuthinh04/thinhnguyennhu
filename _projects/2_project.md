@@ -22,6 +22,13 @@ related_publications: true
 A multistable Kresling cell driven by a harmonic force can stay in one stable state, jump between states, or respond chaotically. Mapping these regimes is needed to use the cell as a dynamic metamaterial.
 
 ### Approach
-- **Dynamic model.** Springs and dampers represent stretching and folding of the creases of a Kresling cell under a force F(t).
-- **Solution method.** A backbone-interpolated cell mapping method provides estimates, and the shooting method refines them into periodic solutions.
+- **Dynamic model.** A two-degree-of-freedom bar-and-hinge model of a bistable Kresling cell, with axial and rotational motion, viscous dampers, and perfectly inelastic contact between the panels, under a harmonic force F(t).
+- **Solution method.** Direct integration, the shooting method, and a backbone-interpolated cell mapping method are combined in a hybrid bifurcation analysis: cell mapping provides estimates and shooting refines them into periodic solutions.
 - **Results.** The analysis produces a bifurcation diagram against forcing amplitude, phase portraits of coexisting responses, and basins of attraction.
+
+### Key findings
+- Several attractors coexist for the same forcing, and chaotic responses appear in some ranges of the forcing amplitude.
+- The bifurcation diagram shows remote period-doubling and period reduction (period-6 to period-5 to period-4 solutions).
+- Some transient motions look periodic and last for hundreds of forcing periods before settling.
+
+**Acknowledgment:** supported in part by the Asahi Glass Foundation.
