@@ -8,14 +8,15 @@ selected_papers: false # publications live on their own page
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: false # news is rendered explicitly below, right after the introduction
+  enabled: false # news is rendered explicitly below
 ---
 
 <style>
   /* Hero */
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 2.2rem; align-items: center; margin: 0.4rem 0 2rem; }
   .hero-text p { margin-bottom: 0.9rem; }
-  .hero-text .lead { font-size: 1.1rem; line-height: 1.6; }
+  .hero-text .lead { margin-bottom: 0.5rem; font-size: 1.25rem; line-height: 1.5; font-weight: 400; }
+  .hero-text .keywords { margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--global-text-color-light); }
   .hero-photo { order: 2; }
   .hero-img picture { display: block; }
   .hero-img figure { margin: 0; }
@@ -26,10 +27,12 @@ announcements:
     .hero { grid-template-columns: 1fr; gap: 1rem; }
     .hero-photo { order: -1; }
     .hero-img { width: 140px; }
+    .hero-text .lead { font-size: 1.12rem; }
   }
 
   /* Section headings */
   .post article h2 { margin-top: 2.2rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--global-divider-color); font-size: 1.6rem; }
+  .sec-link { margin: -0.2rem 0 0; font-size: 0.9rem; }
 
   /* Research direction */
   .dir-flow { margin: 0.8rem 0 1rem; text-align: center; font-weight: 500; }
@@ -38,28 +41,38 @@ announcements:
   .dir-card .tag { font-size: 0.8rem; color: var(--global-text-color-light); }
   .dir-card .obj { margin: 0.1rem 0 0.35rem; font-weight: 600; }
   .dir-card .q { margin: 0; font-size: 0.92rem; line-height: 1.5; }
-  @media (max-width: 720px) { .dir-grid { grid-template-columns: 1fr; gap: 1rem; } }
+  .dir-note { font-size: 0.95rem; }
 
-  /* News and highlights */
-  figure.hl { width: 80%; margin: 0.8rem auto 1.4rem; }
-  figure.hl img, figure.hl video { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--global-divider-color); border-radius: 4px; }
-  figure.hl figcaption { margin-top: 0.4rem; font-size: 0.85rem; color: var(--global-text-color-light); }
+  /* Selected work */
+  .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem 1.4rem; margin: 1.2rem 0 0.8rem; }
+  .work-card .thumb { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; border: 1px solid var(--global-divider-color); border-radius: 4px; }
+  .work-card h3 { margin: 0.6rem 0 0.15rem; font-size: 1rem; line-height: 1.35; font-weight: 600; }
+  .work-card .meta { margin: 0 0 0.3rem; font-size: 0.8rem; color: var(--global-text-color-light); }
+  .work-card .desc { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+
+  /* News */
   .ac-news { list-style: none; padding: 0; margin: 0 0 0.6rem; }
   .ac-news li { display: flex; gap: 1rem; margin-bottom: 0.45rem; }
   .ac-news .d { flex: 0 0 5.2rem; font-weight: 600; font-size: 0.92rem; }
-  .vgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 0.8rem 0 1.4rem; }
-  .vgrid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .vgrid figure { margin: 0; }
-  .vgrid video { display: block; width: 100%; height: auto; border-radius: 4px; }
-  .vgrid figcaption { margin-top: 0.35rem; font-size: 0.8rem; line-height: 1.4; color: var(--global-text-color-light); }
-  @media (max-width: 720px) { .vgrid, .vgrid.two { grid-template-columns: 1fr; } }
-  .hl-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin: -0.4rem 0 0.6rem; }
+
+  /* Education and honors */
+  .edu-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.2rem; }
+  .edu-grid h3 { margin: 1rem 0 0.5rem; font-size: 1.1rem; font-weight: 600; }
+  .edu-grid ul { margin: 0; padding-left: 1.1rem; }
+  .edu-grid li { margin-bottom: 0.5rem; font-size: 0.95rem; line-height: 1.5; }
+
+  @media (max-width: 720px) {
+    .dir-grid, .edu-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .work-grid { grid-template-columns: 1fr; }
+  }
+  @media (min-width: 721px) and (max-width: 900px) { .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 
 <div class="hero">
   <div class="hero-text">
-    <p class="lead">I am an AI researcher working on the <strong>computational design of complex, reconfigurable structures across scales</strong>, at the interface of <strong>physics-informed machine learning</strong> and <strong>computational mechanics</strong>.</p>
-    <p>I am an M.Sc. student in Mechatronics Engineering and a Research Assistant at <a href="https://aira-hust.github.io/AiRA/">AiRA Lab</a>, Hanoi University of Science and Technology (HUST). I build learning models constrained by the governing physics to understand, design, and control structures such as origami metamaterials, DNA origami, and composite laminates. My long-term goal is physics-grounded AI for the next generation of smart systems.</p>
+    <p class="lead">Computational design of complex, reconfigurable structures across scales, from origami metamaterials to DNA origami.</p>
+    <p class="keywords">Physics-informed machine learning · Nonlinear dynamics · Inverse design · DNA origami</p>
+    <p>M.Sc. student in Mechatronics Engineering and Research Assistant at <a href="https://aira-hust.github.io/AiRA/">AiRA Lab</a>, HUST. I build learning models constrained by the governing physics to understand, design, and control structures such as origami metamaterials, DNA origami, and composite laminates, with the long-term goal of physics-grounded AI for next-generation smart systems.</p>
     <p class="hero-links"><a href="{{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}">CV (PDF)</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/blog/' | relative_url }}">Blog</a><a href="mailto:nhuthinh2004@gmail.com">Email</a></p>
   </div>
   <div class="hero-photo">
@@ -69,23 +82,6 @@ announcements:
     <div class="hero-affil">AiRA Lab, HUST · Hanoi, Vietnam</div>
   </div>
 </div>
-
-## News
-
-<ul class="ac-news">
-{%- assign news_items = site.news | sort: "date" | reverse %}
-{%- for item in news_items limit: 5 %}
-<li><span class="d">{{ item.date | date: "%b %Y" }}</span><span>{{ item.content | remove: "<p>" | remove: "</p>" | strip }}</span></li>
-{%- endfor %}
-</ul>
-
-<a href="{{ '/news/' | relative_url }}">All news</a>
-
-## Research Interests
-
-- **Applied machine learning:** physics-informed machine learning (PIML) and generative AI for scientific discovery and inverse problems
-- **Structures:** inverse design and nonlinear dynamics of origami structures, and topology optimization of composite laminates through physics-informed learning
-- **Bio-physics:** molecular dynamics (oxDNA, cadnano) and metadynamics, statistical mechanics of energy landscapes, and machine learning for predicting and designing DNA origami structures
 
 ## Research Direction
 
@@ -111,87 +107,73 @@ Across scales I ask one question: how does a structure's geometry shape its ener
   </div>
 </div>
 
-Current focus: learning-assisted inverse design of Kresling origami, extended to the molecular scale with coarse-grained oxDNA simulations. [Read the full story on the blog]({{ '/blog/2026/one-problem-across-scales/' | relative_url }}).
+<p class="dir-note">Current focus: learning-assisted inverse design of Kresling origami, extended to the molecular scale with coarse-grained oxDNA simulations. <a href="{{ '/blog/2026/one-problem-across-scales/' | relative_url }}">Read the full story on the blog</a>.</p>
 
-## Research Highlights
+## Selected Work
 
-### 1. Inverse Design of Kresling Origami via PINNs
-
-<p class="hl-meta">B.Sc. thesis · VPMS Award · <a href="{{ '/projects/1_project/' | relative_url }}">details</a></p>
-
-A physics-informed neural network maps the axial displacement of a Kresling cell to the rotation of its top polygon. Training combines a target-energy loss with a physics loss on the equilibrium condition ∂U/∂φ, so that design parameters can be identified from a target energy curve.
-
-<figure class="hl">
-  <img src="{{ '/assets/img/research/thesis_kresling_pinn.png' | relative_url }}" alt="Kresling geometry, PINN architecture and loss function of the thesis work" data-zoomable loading="lazy">
-  <figcaption>Kresling geometry, network architecture, and loss function.</figcaption>
-</figure>
-
-<figure class="hl">
-  <video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
-  <figcaption>Energy convergence (left) and the Kresling configuration (right) during PINN training.</figcaption>
-</figure>
-
-### 2. Nonlinear Dynamics of Kresling Origami
-
-<p class="hl-meta">ICEMA25 · SSRN preprint · <a href="{{ '/projects/2_project/' | relative_url }}">details</a></p>
-
-Forced vibration of a Kresling cell, modeled with springs and dampers. A backbone-interpolated cell mapping method and the shooting method give bifurcation diagrams, phase portraits, and basins of attraction.
-
-<figure class="hl">
-  <img src="{{ '/assets/img/publication_preview/kresling_vibration.png' | relative_url }}" alt="Kresling vibration model, method, bifurcation diagram, phase portraits and basins of attraction" data-zoomable loading="lazy">
-  <figcaption>Model, method, bifurcation diagram, phase portraits, and basins of attraction.</figcaption>
-</figure>
-
-<figure class="hl">
-  <video src="{{ '/assets/video/kresling_forced_vibration.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video>
-  <figcaption>3D simulation of the Kresling structure (left) and its axial height over time under harmonic excitation (right).</figcaption>
-</figure>
-
-### 3. Multiple Kresling Designs for One Target Energy Curve
-
-<p class="hl-meta">Submitted to a journal · 27 Nov 2026 · <a href="{{ '/projects/7_project/' | relative_url }}">details</a></p>
-
-A multi-branch physics-informed neural network recovers several distinct Kresling designs that share one target energy curve, shown here for polygons with n = 5 to 12 sides.
-
-<figure class="hl">
-  <img src="{{ '/assets/img/publication_preview/kresling_pinn_journal.png' | relative_url }}" alt="Kresling model, target energy curve and multiple designs from the multi-branch PINN" data-zoomable loading="lazy">
-  <figcaption>Model, target energy curve, and the multiple designs found.</figcaption>
-</figure>
-
-### 4. PINN for Composite Laminates
-
-<p class="hl-meta">ICMAM Lab collaboration · ongoing · <a href="{{ '/projects/5_project/' | relative_url }}">details</a></p>
-
-Topology optimization of laminated plates with a physics-informed network, based on first-order shear deformation theory.
-
-<figure class="hl">
-  <img src="{{ '/assets/img/research/composite_pinn.png' | relative_url }}" alt="Laminated plate setup, optimization loop and optimized topology" data-zoomable loading="lazy">
-  <figcaption>Laminated plate setup, optimization loop, and optimized topology for ply angles [0, 30, 60, 90] degrees.</figcaption>
-</figure>
-
-### 5. Magnetically Actuated Kresling Origami
-
-<p class="hl-meta">In preparation for ICOMMA 2027 · <a href="{{ '/projects/6_project/' | relative_url }}">details</a></p>
-
-A spatial bar-and-hinge model coupled with magnetic actuation, simulated in the open-source Newton-Physics engine. Pulsed fields can address individual cells in arrays and stacks.
-
-<div class="vgrid two">
-  <figure><video src="{{ '/assets/video/kresling_single_pulse.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Single cell switching between open and folded states under two field pulses.</figcaption></figure>
-  <figure><video src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Array of four cells with different moment directions, each addressed selectively.</figcaption></figure>
+<div class="work-grid">
+  <div class="work-card">
+    <a href="{{ '/projects/1_project/' | relative_url }}"><img class="thumb" src="{{ '/assets/img/research/thesis_kresling_pinn.png' | relative_url }}" alt="Kresling geometry, PINN architecture and loss function" loading="lazy"></a>
+    <h3><a href="{{ '/projects/1_project/' | relative_url }}">Inverse Design of Kresling Origami via PINNs</a></h3>
+    <p class="meta">B.Sc. thesis · VPMS Award</p>
+    <p class="desc">A physics-informed network identifies Kresling design parameters from a target energy curve.</p>
+  </div>
+  <div class="work-card">
+    <a href="{{ '/projects/7_project/' | relative_url }}"><img class="thumb" src="{{ '/assets/img/publication_preview/kresling_pinn_journal.png' | relative_url }}" alt="Kresling model, target energy curve and multiple designs" loading="lazy"></a>
+    <h3><a href="{{ '/projects/7_project/' | relative_url }}">Multiple Kresling Designs for One Target Energy Curve</a></h3>
+    <p class="meta">Submitted to a journal · Nov 2026</p>
+    <p class="desc">A multi-branch network recovers several distinct designs that share one energy curve.</p>
+  </div>
+  <div class="work-card">
+    <a href="{{ '/projects/2_project/' | relative_url }}"><img class="thumb" src="{{ '/assets/img/publication_preview/kresling_vibration.png' | relative_url }}" alt="Kresling vibration model, bifurcation diagram and basins of attraction" loading="lazy"></a>
+    <h3><a href="{{ '/projects/2_project/' | relative_url }}">Nonlinear Dynamics of Kresling Origami</a></h3>
+    <p class="meta">ICEMA25 · SSRN preprint</p>
+    <p class="desc">Forced vibration, bifurcation diagrams, and basins of attraction.</p>
+  </div>
+  <div class="work-card">
+    <a href="{{ '/projects/5_project/' | relative_url }}"><img class="thumb" src="{{ '/assets/img/research/composite_pinn.png' | relative_url }}" alt="Laminated plate setup, optimization loop and optimized topology" loading="lazy"></a>
+    <h3><a href="{{ '/projects/5_project/' | relative_url }}">PINN for Composite Laminates</a></h3>
+    <p class="meta">Ongoing · Nafosted project</p>
+    <p class="desc">Mesh-free analysis and topology optimization of laminated plates.</p>
+  </div>
+  <div class="work-card">
+    <a href="{{ '/projects/6_project/' | relative_url }}"><video class="thumb" src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" autoplay loop muted playsinline preload="metadata"></video></a>
+    <h3><a href="{{ '/projects/6_project/' | relative_url }}">Magnetically Actuated Kresling Origami</a></h3>
+    <p class="meta">In preparation · ICOMMA 2027</p>
+    <p class="desc">Bar-and-hinge model with magnetic actuation, including addressable arrays and stacks.</p>
+  </div>
 </div>
 
-## Education
+<p class="sec-link"><a href="{{ '/projects/' | relative_url }}">All research</a> · <a href="{{ '/publications/' | relative_url }}">Publications</a></p>
 
-- **M.Sc., Mechatronics Engineering**, Hanoi University of Science and Technology (HUST), 11/2026 – present
-- **B.Sc., Mechatronics Engineering**, HUST, 10/2022 – 08/2026. GPA 3.69 / 4.0. Thesis: *Modeling and Inverse Design of Kresling Origami via Physics-Informed Neural Networks*
+## News
 
-### Honors and Awards
+<ul class="ac-news">
+{%- assign news_items = site.news | sort: "date" | reverse %}
+{%- for item in news_items limit: 3 %}
+<li><span class="d">{{ item.date | date: "%b %Y" }}</span><span>{{ item.content | remove: "<p>" | remove: "</p>" | strip }}</span></li>
+{%- endfor %}
+</ul>
 
-- Certificate of Merit for Outstanding Graduate, HUST (University-wide; CPA > 3.6, Training Score > 90), 2026
-- VPMS Award for Graduation Thesis with Scientific Value, 2026
-- Outstanding Creative Idea Award, 43rd HUST Annual Student Research Conference, 2026
-- Academic Encouragement Scholarship, HUST (semesters 2023.2, 2024.1, 2024.2, 2025.2)
+<p class="sec-link"><a href="{{ '/news/' | relative_url }}">All news</a></p>
 
-## Contact
+## Education and Honors
 
-Email: [nhuthinh2004@gmail.com](mailto:nhuthinh2004@gmail.com) · AiRA Lab, Hanoi University of Science and Technology, Hanoi, Vietnam
+<div class="edu-grid">
+  <div>
+    <h3>Education</h3>
+    <ul>
+      <li><strong>M.Sc., Mechatronics Engineering</strong>, Hanoi University of Science and Technology (HUST), 11/2026 – present</li>
+      <li><strong>B.Sc., Mechatronics Engineering</strong>, HUST, 10/2022 – 08/2026. GPA 3.69 / 4.0. Thesis: <em>Modeling and Inverse Design of Kresling Origami via Physics-Informed Neural Networks</em></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Honors and Awards</h3>
+    <ul>
+      <li>Certificate of Merit for Outstanding Graduate, HUST (university-wide; CPA &gt; 3.6, Training Score &gt; 90), 2026</li>
+      <li>VPMS Award for Graduation Thesis with Scientific Value, 2026</li>
+      <li>Outstanding Creative Idea Award, 43rd HUST Annual Student Research Conference, 2026</li>
+      <li>Academic Encouragement Scholarship, HUST (semesters 2023.2, 2024.1, 2024.2, 2025.2)</li>
+    </ul>
+  </div>
+</div>
