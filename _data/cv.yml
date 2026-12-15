@@ -85,7 +85,7 @@ cv:
           - Evaluated trajectory-tracking algorithms for parallel mechanisms.
 
     Publications:
-      - title: "Inverse Design of Kresling Origami"
+      - title: "Multiple Kresling Origami Designs for One Target Energy Curve: Inverse Design with a Multi-Branch Physics-Informed Neural Network"
         authors:
           - Thinh Nguyen-Nhu
           - Sy-Ngoc Nguyen
