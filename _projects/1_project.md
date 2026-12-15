@@ -30,7 +30,7 @@ A Kresling cell couples axial compression with rotation of its top polygon, and 
 - **Monostable case.** The energy curve alone was not enough to identify the right parameters here, so an extra rotation-angle loss was added.
 
 ### Limitations
-The inverse problem is one-to-many: different parameter sets can give nearly the same energy curve, and the result depends on the initial guess and can end in a local minimum. This is the motivation for the multi-branch network in the submitted paper on multiple Kresling designs for one target energy curve.
+The inverse problem is one-to-many: different parameter sets can give nearly the same energy curve, and the result depends on the initial guess and can end in a local minimum. This is the motivation for my follow-up work on inverse design.
 
 ### Training animation
 <video src="{{ '/assets/video/kresling_pinn_training.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata" style="display:block;width:80%;height:auto;margin:0 auto;border-radius:4px"></video>

@@ -119,22 +119,10 @@ Across scales I ask one question: how does a structure's geometry shape its ener
     <p class="desc">A physics-informed network identifies Kresling design parameters from a target energy curve.</p>
   </div>
   <div class="work-card">
-    <a href="{{ '/projects/7_project/' | relative_url }}"><img class="thumb" src="{{ '/assets/img/publication_preview/kresling_pinn_journal.png' | relative_url }}" alt="Kresling model, target energy curve and multiple designs" loading="lazy"></a>
-    <h3><a href="{{ '/projects/7_project/' | relative_url }}">Multiple Kresling Designs for One Target Energy Curve</a></h3>
-    <p class="meta">Submitted to a journal · Nov 2026</p>
-    <p class="desc">A multi-branch network recovers several distinct designs that share one energy curve.</p>
-  </div>
-  <div class="work-card">
     <a href="{{ '/projects/2_project/' | relative_url }}"><img class="thumb" src="{{ '/assets/img/publication_preview/kresling_vibration.png' | relative_url }}" alt="Kresling vibration model, bifurcation diagram and basins of attraction" loading="lazy"></a>
     <h3><a href="{{ '/projects/2_project/' | relative_url }}">Nonlinear Dynamics of Kresling Origami</a></h3>
     <p class="meta">ICEMA25 · SSRN preprint</p>
     <p class="desc">Forced vibration, bifurcation diagrams, and basins of attraction.</p>
-  </div>
-  <div class="work-card">
-    <a href="{{ '/projects/5_project/' | relative_url }}"><img class="thumb" src="{{ '/assets/img/research/composite_pinn.png' | relative_url }}" alt="Laminated plate setup, optimization loop and optimized topology" loading="lazy"></a>
-    <h3><a href="{{ '/projects/5_project/' | relative_url }}">PINN for Composite Laminates</a></h3>
-    <p class="meta">Ongoing · Nafosted project</p>
-    <p class="desc">Mesh-free analysis and topology optimization of laminated plates.</p>
   </div>
   <div class="work-card">
     <a href="{{ '/projects/6_project/' | relative_url }}"><video class="thumb" src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" autoplay loop muted playsinline preload="metadata"></video></a>

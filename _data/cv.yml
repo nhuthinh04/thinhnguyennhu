@@ -53,7 +53,7 @@ cv:
         end_date: present
         highlights:
           - Investigate Physics-Informed Machine Learning (PIML) methods for scientific and engineering applications.
-          - Develop PINN architectures for multi-solution inverse design of Kresling Origami structures.
+          - Develop PINN architectures for inverse design of Kresling Origami structures.
           - Conduct molecular dynamics (MD) simulations and structural design of DNA Origami; explore AI-driven approaches for DNA Origami property prediction and design.
           - Serve as Teaching Assistant for the short course AI for Scientific and Engineering (AI4SE) (https://github.com/AiRA-Laboratory/AI4SE).
 
@@ -63,7 +63,7 @@ cv:
         start_date: 2025-12-01
         end_date: present
         highlights:
-          - Apply Physics-Informed Neural Networks (PINN) for structural analysis and design optimization of composite laminates based on First-order Shear Deformation Theory (FSDT).
+          - Apply Physics-Informed Neural Networks (PINN) for structural analysis and design of composite laminates.
 
       - company: Origami Technology Lab, HUST
         position: Research Student
@@ -85,7 +85,7 @@ cv:
           - Evaluated trajectory-tracking algorithms for parallel mechanisms.
 
     Publications:
-      - title: "Multiple Kresling Origami Designs for One Target Energy Curve: Inverse Design with a Multi-Branch Physics-Informed Neural Network"
+      - title: "Inverse Design of Kresling Origami"
         authors:
           - Thinh Nguyen-Nhu
           - Sy-Ngoc Nguyen

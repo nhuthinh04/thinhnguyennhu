@@ -41,7 +41,7 @@ My work here has two sides.
 
 **Inverse design.** Given a target energy curve, which design parameters reproduce it? In my B.Sc. thesis a physics-informed neural network takes the axial displacement $u$ and predicts the rotation $\varphi$. The loss combines a target-energy term with a physics term that penalizes the equilibrium condition $\partial U / \partial \varphi$, so the design parameters can be identified from the curve.
 
-One lesson from this work shaped everything after it: **inverse design problems are usually not one-to-one.** Different geometries can produce almost the same energy curve, and a standard network returns only one of them. This is why a paper we have submitted uses a multi-branch network to recover several distinct designs for one target.
+One lesson from this work shaped everything after it: **inverse design problems are usually not one-to-one.** Different geometries can produce almost the same energy curve, and a standard network returns only one of them. This is why I now treat inverse design as a search for a set of designs, not a single answer, and I will write about that once the related work is published.
 
 ## Scale 2: DNA origami (nano)
 
