@@ -72,7 +72,7 @@ announcements:
   <div class="hero-text">
     <p class="lead">Computational design of complex, reconfigurable structures across scales, from origami metamaterials to DNA origami.</p>
     <p class="keywords">Applied Machine Learning · Inverse Design · Structures · Bio-physics</p>
-    <p>I'm M.Sc. student in Mechatronics Engineering and Research Assistant at <a href="https://aira-hust.github.io/AiRA/">AiRA Lab</a>, HUST</p>
+    <p>I'm M.Sc. student in Mechatronics Engineering and Research Assistant at <a href="https://aira-hust.github.io/AiRA/">AiRA Lab</a>, HUST. I build learning models constrained by the governing physics to understand, design, and control structures such as origami metamaterials, DNA origami, and composite laminates, with the long-term goal of physics-grounded AI for next-generation smart systems.</p>
     <p class="hero-links"><a href="{{ '/assets/pdf/CV_Thinh.pdf' | relative_url }}">CV (PDF)</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/blog/' | relative_url }}">Blog</a><a href="mailto:nhuthinh2004@gmail.com">Email</a></p>
   </div>
   <div class="hero-photo">
