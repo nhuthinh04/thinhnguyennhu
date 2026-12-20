@@ -192,7 +192,8 @@
         "Operator Learning",
         "Kolmogorov–Arnold Networks (KAN)",
         "Generative Modeling (VAE, Diffusion)",
-        "CNN"
+        "CNN",
+        "Graph Neural Networks (GNN)"
       ]
     },
     {
@@ -200,6 +201,7 @@
       "level": "Intermediate",
       "keywords": [
         "Molecular Dynamics (MD) Simulation",
+        "Metadynamics",
         "cadnano",
         "oxDNA"
       ]

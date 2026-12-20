@@ -8,7 +8,8 @@ giscus_comments: false
 ---
 
 **Status:** Completed (10/2024 – 06/2025)  
-**Affiliation:** Project XYaZ Lab, HUST
+**Affiliation:** Project XYaZ Lab, HUST  
+**Code:** [github.com/nhuthinh04/Parallel_robot_3RRR](https://github.com/nhuthinh04/Parallel_robot_3RRR)
 
 ### Problem
 Parallel mechanisms offer high stiffness and accuracy, but their closed kinematic chains make dynamic modeling and control harder than for serial arms.

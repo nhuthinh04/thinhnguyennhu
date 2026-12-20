@@ -166,12 +166,12 @@ cv:
       - name: Machine Learning
         level: Advanced
         icon: fa-solid fa-brain
-        keywords: "Physics-Informed Machine Learning (PIML), Operator Learning, Kolmogorov–Arnold Networks (KAN), Generative Modeling (VAE, Diffusion), CNN"
+        keywords: "Physics-Informed Machine Learning (PIML), Operator Learning, Kolmogorov–Arnold Networks (KAN), Generative Modeling (VAE, Diffusion), CNN, Graph Neural Networks (GNN)"
 
       - name: Molecular Dynamics
         level: Intermediate
         icon: fa-solid fa-dna
-        keywords: "Molecular Dynamics (MD) Simulation, cadnano, oxDNA"
+        keywords: "Molecular Dynamics (MD) Simulation, Metadynamics, cadnano, oxDNA"
 
       - name: Mathematical Tools
         level: Advanced
